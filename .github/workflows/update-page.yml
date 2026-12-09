@@ -2,7 +2,7 @@ name: Update Landing Page
 
 on:
   release:
-    types: [published]
+    types: [published,edited]
 
 permissions:
   contents: write
