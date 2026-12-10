@@ -1,0 +1,4 @@
+1. Introduce the feature of claiming the rewards points daily.
+2. You can now mark games as favorite or Un-favorite.
+3. Made attractive profile screen.
+4. And many Enhancement in UI.
